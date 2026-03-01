@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RTO Vehicle Verification System</title>
+    <style>
+        body {
+            margin:0;
+            font-family: Arial;
+            background:#0b132b;
+            color:white;
+        }
+
+        .header {
+            background:#1c2541;
+            padding:15px;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        .container {
+            text-align:center;
+            margin-top:60px;
+        }
+
+        input {
+            padding:14px;
+            width:260px;
+            border-radius:6px;
+            border:none;
+            font-size:16px;
+        }
+
+        button {
+            padding:14px 22px;
+            background:#e63946;
+            border:none;
+            border-radius:6px;
+            color:white;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        #resultCard {
+            margin-top:40px;
+            display:inline-block;
+            padding:25px;
+            border-radius:12px;
+            min-width:340px;
+            font-size:18px;
+        }
+
+        .footer {
+            position:fixed;
+            bottom:0;
+            width:100%;
+            background:#1c2541;
+            padding:10px;
+            text-align:center;
+            font-size:14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+🚓 National Vehicle Authorization System — Police Access
+</div>
+
+<div class="container">
+
+<h2>Search Vehicle Record</h2>
+
+<input id="vehicle" placeholder="Enter Vehicle Number">
+<button onclick="verify()">VERIFY</button>
+
+<div id="resultCard"></div>
+
+</div>
+
+<div class="footer">
+Authorized Personnel Only
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
